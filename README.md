@@ -1,4 +1,4 @@
-# Flask App
+# Flask AI App
 
 This is a Flask-based web application designed to handle customer inquiries using an AI assistant. The application provides a simple interface for users to interact with the AI model and receive helpful and concise responses.
 
